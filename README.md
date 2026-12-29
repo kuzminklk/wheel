@@ -18,6 +18,12 @@ Formatting & checks: Prettier, ESLint, TypeScript, Vitest, custom i18n parity ch
 Deployment: Vercel (statically pre-rendered locale routes + stateless `POST /api/booking`)  
 Version control: Git, GitHub
 
+### Live
+
+- Russian — <https://wheel-five-smoky.vercel.app/ru>
+- Belarusian — <https://wheel-five-smoky.vercel.app/be>
+- English — <https://wheel-five-smoky.vercel.app/en>
+
 ### Documentation
 
 - [AGENTS.md](AGENTS.md) — project guide for AI agents
