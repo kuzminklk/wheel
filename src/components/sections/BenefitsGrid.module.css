@@ -1,0 +1,117 @@
+.notes {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 20px 48px;
+	margin-top: 24px;
+	margin-bottom: clamp(36px, 5vw, 56px);
+}
+
+.note {
+	font-size: 15px;
+	line-height: 1.55;
+	color: var(--fg-dim);
+	max-width: 52ch;
+}
+
+/* DriveElectro ПРАЙС ПОСЛУГ 3-column architectural bento */
+.grid {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 18px;
+}
+
+.card {
+	position: relative;
+	min-height: 280px;
+	padding: 24px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	gap: 24px;
+	overflow: hidden;
+}
+
+/* Card 1: minimalist 1px hairline outline card matching DriveElectro */
+.cardOutline {
+	background-color: var(--bg-elevated);
+	border: 1px solid var(--border-strong);
+	color: var(--fg);
+}
+
+/* Cards 2-6: crimson-duotone automotive plate cards */
+.cardPhoto {
+	background-color: var(--plate-bg);
+	border: 1px solid var(--border);
+	color: #f4f4f2;
+}
+
+.bgImage {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	transition: transform var(--dur-mid) var(--ease);
+}
+
+.cardPhoto:hover .bgImage {
+	transform: scale(1.03);
+}
+
+.scrim {
+	position: absolute;
+	inset: 0;
+	background: var(--plate-overlay);
+}
+
+.cardBody {
+	position: relative;
+	z-index: 1;
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.cardTitle {
+	font-family: var(--font-display), sans-serif;
+	font-size: 20px;
+	font-weight: 500;
+	text-transform: uppercase;
+	letter-spacing: 0.02em;
+	line-height: 1.2;
+}
+
+.cardDesc {
+	font-size: 14px;
+	line-height: 1.5;
+	color: inherit;
+	opacity: 0.88;
+}
+
+.cardOutline .cardDesc {
+	color: var(--fg-dim);
+	opacity: 1;
+}
+
+.cardFoot {
+	position: relative;
+	z-index: 1;
+}
+
+@media (max-width: 960px) {
+	.notes,
+	.grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 620px) {
+	.notes,
+	.grid {
+		grid-template-columns: 1fr;
+	}
+
+	.card {
+		min-height: 230px;
+	}
+}

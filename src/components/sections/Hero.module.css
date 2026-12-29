@@ -1,0 +1,175 @@
+.hero {
+	padding-top: clamp(20px, 3vw, 38px);
+	padding-bottom: clamp(44px, 5vw, 76px);
+}
+
+.telemetry {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	padding-bottom: clamp(16px, 2.2vw, 28px);
+	font-family: var(--font-mono), monospace;
+	font-size: 12px;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	color: var(--muted);
+}
+
+.city {
+	color: var(--accent-text);
+}
+
+.displayBlock {
+	margin-bottom: clamp(20px, 2.6vw, 32px);
+}
+
+.wordmark {
+	display: block;
+	font-family: var(--font-display), sans-serif;
+	font-size: clamp(42px, 7.2vw, 94px);
+	font-weight: 300;
+	line-height: 0.96;
+	letter-spacing: -0.03em;
+	text-transform: uppercase;
+	color: var(--fg);
+}
+
+.headline {
+	margin-top: clamp(6px, 1.2vw, 14px);
+	padding-left: clamp(0px, 9vw, 132px);
+	font-family: var(--font-display), sans-serif;
+	font-size: clamp(32px, 5.6vw, 72px);
+	font-weight: 400;
+	line-height: 1.08;
+	letter-spacing: -0.025em;
+	color: var(--fg);
+}
+
+.subRow {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) auto;
+	align-items: end;
+	gap: 20px 40px;
+	padding-left: clamp(0px, 9vw, 132px);
+	margin-bottom: clamp(20px, 2.8vw, 34px);
+}
+
+.lead {
+	max-width: 52ch;
+	font-size: clamp(15px, 1.4vw, 17px);
+	line-height: 1.58;
+	color: var(--fg-dim);
+}
+
+.actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px;
+}
+
+.rackFigure {
+	position: relative;
+	border-top: 1px solid var(--border);
+	padding-top: clamp(12px, 2vw, 24px);
+}
+
+.rackStage {
+	position: relative;
+	width: 100%;
+	overflow: hidden;
+}
+
+.rackImage {
+	width: 100%;
+	height: auto;
+	display: block;
+}
+
+.rackLight {
+	display: none;
+	mix-blend-mode: multiply;
+}
+
+:global(html[data-theme='light']) .rackDark {
+	display: none;
+}
+
+:global(html[data-theme='light']) .rackLight {
+	display: block;
+}
+
+/* Technical dimension line inspired by partner site + Swiss automotive grids */
+.dimension {
+	display: grid;
+	grid-template-columns: 1fr auto 1fr;
+	align-items: center;
+	gap: 16px;
+	margin-top: clamp(12px, 2vw, 22px);
+	font-family: var(--font-mono), monospace;
+	font-size: 12px;
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+	color: var(--muted);
+	text-align: center;
+}
+
+.dimensionRule {
+	position: relative;
+	display: block;
+	height: 1px;
+	background-color: var(--border-strong);
+}
+
+.dimensionRuleLeft::before,
+.dimensionRuleRight::after {
+	content: '';
+	position: absolute;
+	top: -5px;
+	width: 1px;
+	height: 11px;
+	background-color: var(--accent);
+}
+
+.dimensionRuleLeft::before {
+	left: 0;
+}
+
+.dimensionRuleRight::after {
+	right: 0;
+}
+
+@media (max-width: 900px) {
+	.headline,
+	.subRow {
+		padding-left: 0;
+	}
+
+	.subRow {
+		grid-template-columns: 1fr;
+		align-items: start;
+	}
+}
+
+@media (max-width: 560px) {
+	.telemetry {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 4px;
+	}
+
+	.actions {
+		flex-direction: column;
+		align-items: stretch;
+	}
+
+	.dimension {
+		grid-template-columns: 1fr;
+		gap: 8px;
+	}
+
+	.dimensionRule {
+		display: none;
+	}
+}
