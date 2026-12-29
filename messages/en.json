@@ -1,0 +1,363 @@
+{
+	"meta": {
+		"siteName": "Wheel — руль.бел",
+		"brandShort": "Wheel",
+		"wordmark": "WHEEL",
+		"title": "Steering Rack Repair in Hrodna — 6-Month Warranty | Wheel (руль.бел)",
+		"description": "Dedicated steering rack repair and restoration in Hrodna, Belarus. 15 years focused exclusively on steering racks. Up to 60% cheaper than new, old rack trade-in, 6-month warranty, free diagnostics.",
+		"keywords": "steering rack repair Hrodna, steering rack restoration Belarus, free steering diagnostics Hrodna, hydraulic steering rack exchange, руль.бел",
+		"ogAlt": "Wheel (руль.бел) — steering rack repair and free diagnostics in Hrodna",
+		"city": "Hrodna",
+		"country": "Belarus"
+	},
+	"a11y": {
+		"skipToContent": "Skip to content",
+		"homeLink": "Wheel (руль.бел) — home",
+		"mainNav": "Primary navigation",
+		"localeNav": "Language selection",
+		"quickBar": "Quick contact",
+		"openMenu": "Open menu",
+		"closeMenu": "Close menu",
+		"themeDark": "Dark",
+		"themeLight": "Light",
+		"switchToLight": "Switch to light theme",
+		"switchToDark": "Switch to dark theme",
+		"copiedPhone": "Phone number copied"
+	},
+	"nav": {
+		"about": "About",
+		"symptoms": "Symptoms",
+		"benefits": "Terms",
+		"diagnostics": "Diagnostics",
+		"faq": "FAQ",
+		"cta": "Book now"
+	},
+	"hero": {
+		"cityLabel": "Hrodna · Belarus",
+		"titlePrefix": "Steering rack",
+		"titleHighlight": "[repair]",
+		"lead": "Focused exclusively on steering racks for 15 years. Repair costs up to 60% less than a new rack and comes with a 6-month warranty.",
+		"ctaPrimary": "Book free diagnostics",
+		"ctaCall": "Call now",
+		"rackAlt": "Restored automotive steering rack",
+		"dimensionCaption": "We repair steering racks for all makes and models"
+	},
+	"about": {
+		"statementBefore": "We specialise exclusively in ",
+		"statementHighlight": "steering racks.",
+		"statementAfter": " Precise bench restoration, a 6-month warranty, and clear, plain-language explanations before any work begins.",
+		"stats": [
+			{
+				"value": "15+",
+				"label": "years working only on steering racks"
+			},
+			{
+				"value": "6 mo",
+				"label": "warranty on every completed repair"
+			},
+			{
+				"value": "up to 60%",
+				"label": "less than buying a brand-new rack"
+			},
+			{
+				"value": "0 BYN",
+				"label": "free steering rack diagnostics"
+			}
+		]
+	},
+	"symptoms": {
+		"heading": "Warning signs",
+		"intro": "Recognise any of these signs? We inspect your rack for free. Coming in early keeps costs down — a small leak or knock eventually ruins the entire assembly.",
+		"cta": "Book free diagnostics",
+		"items": [
+			{
+				"code": "[01]",
+				"title": "Heavy or stiff steering",
+				"image": "/images/plate-steering.webp",
+				"imageAlt": "Car steering wheel inside a dark cockpit",
+				"points": [
+					"Turning the wheel requires noticeably more effort than it used to",
+					"Resistance feels uneven, binding near full lock or when cold",
+					"Usually caused by worn rotary valve seals or low power steering pressure"
+				]
+			},
+			{
+				"code": "[02]",
+				"title": "Knocking, grinding, or squealing",
+				"image": "/images/plate-chassis.webp",
+				"imageAlt": "Front brake rotor and wheel hub assembly",
+				"points": [
+					"Dull knocks over bumps or during sharp turns",
+					"Grinding or squealing noise while turning the wheel at a standstill",
+					"Points to worn rack-and-pinion teeth, bushings, or input shaft bearings"
+				]
+			},
+			{
+				"code": "[03]",
+				"title": "Steering wheel vibration",
+				"image": "/images/plate-gauge.webp",
+				"imageAlt": "Illuminated analog tachometer gauge",
+				"points": [
+					"Noticeable shudder through the rim at road speed or through corners",
+					"Vibration intensifies when braking or changing lanes",
+					"Gradually wears out tie rods, ball joints, and front tyres"
+				]
+			},
+			{
+				"code": "[04]",
+				"title": "Steering play & looseness",
+				"image": "/images/plate-wheel-play.webp",
+				"imageAlt": "Steering wheel and steering column",
+				"points": [
+					"Excess free play before the front wheels respond to steering input",
+					"Harder to hold a steady straight line or track accurately through turns",
+					"Direct handling risk — have the rack inspected before failure worsens"
+				]
+			},
+			{
+				"code": "[05]",
+				"title": "Power steering fluid leaks",
+				"image": "/images/plate-hydraulics.webp",
+				"imageAlt": "Engine bay and power steering components",
+				"points": [
+					"Fluid spots appearing under the car around the front axle and rack",
+					"Reservoir fluid level drops steadily and rubber dust boots turn wet",
+					"Worn oil seals let fluid escape and allow moisture and grit onto the shaft"
+				]
+			}
+		]
+	},
+	"benefits": {
+		"heading": "Why repair with us",
+		"noteLeft": "Diagnostics are completely free. We inspect the rack, power steering fluid, free play, and hydraulic pressure before quoting exact work.",
+		"noteRight": "Note: final repair cost depends on the exact fault and is always agreed upfront after diagnostics — no surprises.",
+		"items": [
+			{
+				"title": "Free diagnostics",
+				"description": "Full check of the rack, fluid condition, free play, and system pressure at zero cost.",
+				"tag": "[ 0 BYN ]",
+				"variant": "outline",
+				"image": "/images/plate-diagnostics.webp",
+				"imageAlt": "Steering rack mounted on a hydraulic test bench"
+			},
+			{
+				"title": "Up to 60% less than new",
+				"description": "We restore your existing rack to factory tolerances instead of replacing it with a costly new unit.",
+				"tag": "[ up to −60% ]",
+				"variant": "photo",
+				"image": "/images/plate-steering.webp",
+				"imageAlt": "Automotive steering wheel"
+			},
+			{
+				"title": "Old rack trade-in",
+				"description": "Need your car back fast? Hand in your faulty rack as trade-in and take a ready restored unit.",
+				"tag": "[ exchange ]",
+				"variant": "photo",
+				"image": "/images/plate-chassis.webp",
+				"imageAlt": "Front chassis and brake hub"
+			},
+			{
+				"title": "6-month warranty",
+				"description": "Every completed steering rack repair carries a 6-month warranty.",
+				"tag": "[ 6 months ]",
+				"variant": "photo",
+				"image": "/images/plate-gauge.webp",
+				"imageAlt": "Precision dashboard gauge"
+			},
+			{
+				"title": "Proven OEM-grade parts",
+				"description": "We install only proven oil seals, bushings, dust boots, and rebuild kits.",
+				"tag": "[ OEM parts ]",
+				"variant": "photo",
+				"image": "/images/plate-hydraulics.webp",
+				"imageAlt": "Vehicle engine compartment"
+			},
+			{
+				"title": "All makes & models",
+				"description": "We repair steering racks across all passenger car makes and models.",
+				"tag": "[ all makes ]",
+				"variant": "photo",
+				"image": "/images/plate-wheel-play.webp",
+				"imageAlt": "Steering column assembly"
+			}
+		]
+	},
+	"diagnostics": {
+		"heading": "How diagnostics work",
+		"intro": "Free of charge in Hrodna. Five structured inspection checkpoints:",
+		"imageAlt": "Steering rack clamped on a hydraulic diagnostic test bench with a pressure manometer",
+		"imageCaption": "[ 0 BYN · on-car & bench inspection ]",
+		"outro": "Right after diagnostics, we explain exactly what is wrong and what needs to be done.",
+		"steps": [
+			{
+				"code": "[01]",
+				"title": "Visual inspection",
+				"description": "Check the rack and power steering system for leaks, inspecting dust boots, seals, inner tie rods, and tie rod ends."
+			},
+			{
+				"code": "[02]",
+				"title": "Fluid check",
+				"description": "Inspect power steering reservoir fluid level, colour, and condition for wear particles or aeration."
+			},
+			{
+				"code": "[03]",
+				"title": "Acoustic test",
+				"description": "Turn the wheel with the engine running and on the move to pinpoint knocks, grinding, or whine."
+			},
+			{
+				"code": "[04]",
+				"title": "Free-play check",
+				"description": "Measure steering wheel free play and observe how response changes lock to lock."
+			},
+			{
+				"code": "[05]",
+				"title": "Pressure test",
+				"description": "Use a pressure manometer to verify hydraulic power steering pump output under load."
+			}
+		]
+	},
+	"warning": {
+		"badge": "[ safety critical ]",
+		"heading": "Do not repair a steering rack yourself",
+		"body": "The steering rack controls your vehicle. An assembly error can cause a crash, improperly seated seals leak immediately, and poor adjustment causes vehicle pull and rapid tyre wear. Reliable restoration requires a test bench, a pressure gauge, and hands-on experience."
+	},
+	"faq": {
+		"heading": "Frequently asked",
+		"sub": "Clear answers on repair costs, rack exchange trade-in, diagnostics, and warranty.",
+		"items": [
+			{
+				"question": "How much does steering rack repair cost?",
+				"answer": "Pricing depends on the specific fault. Repair typically runs up to 60% cheaper than a new rack, and we quote the exact figure right after free diagnostics."
+			},
+			{
+				"question": "Can I replace the rack immediately instead of waiting for repair?",
+				"answer": "Yes. You hand in your faulty steering rack as trade-in credit and leave with a ready restored unit."
+			},
+			{
+				"question": "What warranty comes with the repair?",
+				"answer": "Every steering rack repair is covered by a 6-month warranty."
+			},
+			{
+				"question": "Do diagnostics cost anything?",
+				"answer": "No — diagnostics are free. We inspect the rack, check power steering fluid, measure play, and test system pressure."
+			},
+			{
+				"question": "Which car brands do you service?",
+				"answer": "We repair steering racks for all passenger vehicle makes and models."
+			},
+			{
+				"question": "Is it safe to keep driving with a faulty steering rack?",
+				"answer": "Do not delay: steering precision degrades, and a minor leak or knock eventually destroys the entire rack, making repair significantly more expensive."
+			}
+		]
+	},
+	"contact": {
+		"channelsHeading": "Reach us directly",
+		"callLabel": "call",
+		"viberLabel": "viber",
+		"telegramLabel": "telegram",
+		"bookingHeading": "Book free diagnostics",
+		"bookingSub": "Leave your phone number — we will call back, answer your questions, and schedule a convenient time in Hrodna.",
+		"directPrompt": "Or call the workshop directly:",
+		"copyPhone": "Copy phone",
+		"locationNote": "Hrodna, Belarus · Steering racks only",
+		"form": {
+			"nameLabel": "Name",
+			"namePlaceholder": "Alex",
+			"phoneLabel": "Phone",
+			"phonePlaceholder": "+375 33 000-00-00",
+			"commentLabel": "Car make & symptoms",
+			"commentOptional": "optional",
+			"commentPlaceholder": "e.g. Audi A6, knock when turning right and wet boot",
+			"submit": "Book free diagnostics",
+			"submitting": "Sending…",
+			"privacyNote": "By submitting, you agree to your contact details being used solely to return your call. See our privacy policy.",
+			"successDelivered": "Request received! Our technician will call {phone} to confirm your free diagnostics slot.",
+			"successReady": "Request prepared. For instant booking, send it via Telegram or call us directly at {phone}.",
+			"openTelegram": "Send via Telegram",
+			"openViber": "Message on Viber",
+			"copySummary": "Copy request text",
+			"copiedSummary": "Request copied",
+			"errors": {
+				"name_required": "Please enter your name (at least 2 characters).",
+				"name_too_long": "Name is too long (max 60 characters).",
+				"phone_required": "Please enter your phone number.",
+				"phone_invalid": "Check the phone number format (e.g. +375 33 669-43-39).",
+				"comment_too_long": "Comment is too long (max 500 characters).",
+				"network": "Could not send the form — please call directly or message us."
+			}
+		}
+	},
+	"callbar": {
+		"call": "Call",
+		"viber": "Viber",
+		"telegram": "Telegram",
+		"book": "Book"
+	},
+	"footer": {
+		"locationTitle": "City",
+		"locationValue": "Hrodna, Belarus",
+		"serviceNote": "Steering rack repair · 15 years focus",
+		"phoneTitle": "Phone & messengers",
+		"madeBy": "Built by Digital Belarus",
+		"credits": "Credits & licenses",
+		"privacy": "Privacy policy"
+	},
+	"privacy": {
+		"title": "Privacy Policy",
+		"description": "How Wheel (руль.бел) handles diagnostic callback requests and browser storage.",
+		"back": "Back to home",
+		"intro": "Wheel (руль.бел) uses no advertising trackers, no analytics cookies, and stores no customer database on the website.",
+		"sections": [
+			{
+				"title": "1. Information you provide",
+				"body": "When submitting the free diagnostics form, you voluntarily share your name, phone number, and optionally your vehicle make and symptoms."
+			},
+			{
+				"title": "2. How it is used",
+				"body": "Your details are used strictly to call you back or reply in a messenger to schedule free steering rack diagnostics in Hrodna."
+			},
+			{
+				"title": "3. Browser storage",
+				"body": "Your selected theme (dark or light) is saved only locally in your browser (localStorage key wheel-theme). Language is encoded in the URL path (/ru, /be, /en) without cookies."
+			},
+			{
+				"title": "4. Contact regarding your request",
+				"body": "For any questions about your enquiry, reach us by phone at +375 33 669-43-39 or via Telegram/Viber."
+			}
+		]
+	},
+	"credits": {
+		"title": "Credits & Licenses",
+		"description": "Visual inspiration, photography, typography, and licences behind Wheel (руль.бел).",
+		"back": "Back to home",
+		"intro": "Transparent attribution for every photograph, typeface, and design reference used on Wheel (руль.бел).",
+		"designHeading": "Visual direction & engineering",
+		"designBody": "Visual design is inspired by the DriveElectro automotive service website concept by Uliana Kushta on Behance, adapted for a specialised steering rack workshop in Hrodna with both dark and light themes. Service copy structure and workshop bench photography reference partner service рейки.бел. Engineered by Digital Belarus (Daniel Kuzmin).",
+		"typeHeading": "Typography",
+		"typeBody": "Manrope, Inter, and JetBrains Mono are licensed under the SIL Open Font License (OFL) and self-hosted at build time via next/font with zero runtime third-party font requests.",
+		"imagesHeading": "Photography & colour grading",
+		"subjects": {
+			"heroRack": "Studio photograph of a restored steering rack (hero centerpiece)",
+			"diagnosticsBench": "Steering rack mounted on a hydraulic diagnostic test bench",
+			"bmwWheel": "Car steering wheel and night instrument cluster",
+			"audiBrake": "Ceramic brake rotor and front wheel hub assembly",
+			"mbWheel": "Classic steering wheel and steering column",
+			"tachometer": "Illuminated analog tachometer gauge",
+			"engineBay": "Open hood engine bay and under-hood components"
+		},
+		"treatments": {
+			"rackCutout": "Background isolation and dual-theme metallic grading for dark and light modes (WebP)",
+			"crimsonDuotone": "Cropping, contrast curve, and signature obsidian-to-crimson duotone grading (WebP)"
+		},
+		"sourceLabel": "Source",
+		"licenseLabel": "License",
+		"treatmentLabel": "Treatment"
+	},
+	"notFound": {
+		"code": "[ 404 ]",
+		"title": "Page not found",
+		"description": "That URL does not exist on Wheel (руль.бел). Return to the home page to book free steering rack diagnostics in Hrodna.",
+		"backHome": "Back to home"
+	}
+}
