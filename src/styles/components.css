@@ -1,0 +1,137 @@
+.container {
+	width: 100%;
+	max-width: var(--container);
+	margin-inline: auto;
+	padding-inline: var(--gutter);
+}
+
+.section {
+	padding-block: var(--section-pad);
+	border-top: 1px solid var(--border);
+}
+
+.section-plain {
+	padding-block: var(--section-pad);
+}
+
+.mono {
+	font-family: var(--font-mono), ui-monospace, monospace;
+}
+
+.section-title {
+	font-family: var(--font-display), var(--font-sans), sans-serif;
+	font-size: clamp(28px, 3.6vw, 44px);
+	font-weight: 400;
+	text-transform: uppercase;
+	letter-spacing: 0.02em;
+	line-height: 1.08;
+	color: var(--fg);
+}
+
+/* Signature DriveElectro solid crimson inline highlight block */
+.highlight-block {
+	display: inline-block;
+	padding: 0.08em 0.24em 0.16em;
+	background-color: var(--accent);
+	color: var(--accent-fg);
+	line-height: 1.05;
+}
+
+/* Sharp 0px rectangular buttons matching DriveElectro */
+.btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+	min-height: 46px;
+	padding: 0 24px;
+	border: 1px solid transparent;
+	border-radius: var(--radius);
+	font-family: var(--font-sans), sans-serif;
+	font-size: 14px;
+	font-weight: 500;
+	letter-spacing: 0.01em;
+	white-space: nowrap;
+	transition:
+		background-color var(--dur-fast) var(--ease),
+		color var(--dur-fast) var(--ease),
+		border-color var(--dur-fast) var(--ease);
+}
+
+.btn-primary {
+	background-color: var(--bg-invert);
+	color: var(--fg-invert);
+	border-color: var(--bg-invert);
+}
+
+.btn-primary:hover {
+	background-color: var(--accent);
+	color: var(--accent-fg);
+	border-color: var(--accent);
+}
+
+.btn-accent {
+	background-color: var(--accent);
+	color: var(--accent-fg);
+	border-color: var(--accent);
+}
+
+.btn-accent:hover {
+	background-color: var(--accent-hover);
+	border-color: var(--accent-hover);
+}
+
+.btn-outline {
+	background-color: transparent;
+	color: var(--fg);
+	border-color: var(--border-strong);
+}
+
+.btn-outline:hover {
+	border-color: var(--accent);
+	color: var(--accent-text);
+}
+
+.btn-sm {
+	min-height: 36px;
+	padding: 0 16px;
+	font-size: 13px;
+}
+
+.index-badge {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	padding: 4px 10px;
+	background-color: var(--accent);
+	color: var(--accent-fg);
+	font-family: var(--font-mono), monospace;
+	font-size: 14px;
+	font-weight: 500;
+	letter-spacing: 0.04em;
+	line-height: 1.2;
+}
+
+.tag-invert {
+	display: inline-block;
+	padding: 4px 10px;
+	background-color: #f2f2f0;
+	color: #050505;
+	font-family: var(--font-mono), monospace;
+	font-size: 13px;
+	font-weight: 500;
+	letter-spacing: 0.02em;
+	line-height: 1.25;
+}
+
+.tag-outline {
+	display: inline-block;
+	padding: 4px 10px;
+	border: 1px solid var(--border-strong);
+	color: var(--fg);
+	font-family: var(--font-mono), monospace;
+	font-size: 13px;
+	font-weight: 500;
+	letter-spacing: 0.02em;
+	line-height: 1.25;
+}

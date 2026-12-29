@@ -1,0 +1,120 @@
+.page {
+	padding-block: clamp(44px, 6vw, 84px);
+}
+
+.backLink {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	margin-bottom: 28px;
+	font-family: var(--font-mono), monospace;
+	font-size: 13px;
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+	color: var(--accent-text);
+}
+
+.backLink:hover {
+	text-decoration: underline;
+	text-underline-offset: 4px;
+}
+
+.title {
+	font-family: var(--font-display), sans-serif;
+	font-size: clamp(32px, 5vw, 56px);
+	font-weight: 400;
+	text-transform: uppercase;
+	letter-spacing: 0.01em;
+	margin-bottom: 18px;
+}
+
+.intro {
+	max-width: 68ch;
+	font-size: 17px;
+	line-height: 1.6;
+	color: var(--fg-dim);
+	margin-bottom: 44px;
+}
+
+.blocks {
+	display: flex;
+	flex-direction: column;
+	border-top: 1px solid var(--border);
+}
+
+.block {
+	padding-block: 28px;
+	border-bottom: 1px solid var(--border);
+	display: grid;
+	grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr);
+	gap: 16px 40px;
+}
+
+.blockHeading {
+	font-family: var(--font-display), sans-serif;
+	font-size: 20px;
+	font-weight: 500;
+	color: var(--fg);
+}
+
+.blockBody {
+	font-size: 15px;
+	line-height: 1.65;
+	color: var(--fg-dim);
+}
+
+.creditList {
+	list-style: none;
+	padding: 0;
+	margin-top: 20px;
+	border-top: 1px solid var(--border);
+}
+
+.creditRow {
+	padding-block: 20px;
+	border-bottom: 1px solid var(--border);
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+	gap: 10px 32px;
+}
+
+.assetPath {
+	font-family: var(--font-mono), monospace;
+	font-size: 12px;
+	color: var(--accent-text);
+	margin-bottom: 6px;
+}
+
+.creditTitle {
+	font-size: 16px;
+	font-weight: 500;
+	color: var(--fg);
+}
+
+.creditMeta {
+	font-size: 14px;
+	line-height: 1.6;
+	color: var(--fg-dim);
+}
+
+.creditMeta a {
+	color: var(--fg);
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
+.creditMeta a:hover {
+	color: var(--accent-text);
+}
+
+.notFoundWrap {
+	padding-block: clamp(72px, 12vw, 140px);
+	max-width: 600px;
+}
+
+@media (max-width: 760px) {
+	.block,
+	.creditRow {
+		grid-template-columns: 1fr;
+	}
+}

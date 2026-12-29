@@ -1,0 +1,89 @@
+/* ==========================================================================
+   Design tokens — "Precision Crimson Chassis" (DriveElectro-inspired)
+   Dual themes: Obsidian Bay (dark) & Daylight Blueprint (light)
+   ========================================================================== */
+
+:root,
+html[data-theme='dark'] {
+	color-scheme: dark;
+
+	--bg: #050505;
+	--bg-elevated: #0d0d0f;
+	--bg-surface: #151518;
+	--bg-invert: #f2f2f0;
+
+	--fg: #f0f0ee;
+	--fg-dim: #b6b6bc;
+	--muted: #8a8a92;
+	--fg-invert: #050505;
+
+	--accent: #e10613;
+	--accent-hover: #ff1a26;
+	--accent-text: #ff4752;
+	--accent-line: #940b14;
+	--accent-fg: #ffffff;
+
+	--border: #26262a;
+	--border-strong: #52525a;
+
+	--warning-bg: #0f0d0e;
+	--warning-fg: #f2f2f0;
+	--warning-dim: #c4c4ca;
+	--warning-border: #381014;
+
+	--plate-bg: #0a0a0c;
+	--plate-overlay: linear-gradient(180deg, rgba(5, 5, 6, 0.42) 0%, rgba(5, 5, 6, 0.88) 100%);
+	--header-bg: rgba(5, 5, 5, 0.9);
+	--focus-ring: #ff4752;
+}
+
+html[data-theme='light'] {
+	color-scheme: light;
+
+	--bg: #f4f4f1;
+	--bg-elevated: #ffffff;
+	--bg-surface: #e8e8e4;
+	--bg-invert: #0a0a0c;
+
+	--fg: #0a0a0c;
+	--fg-dim: #36363c;
+	--muted: #585862;
+	--fg-invert: #f4f4f1;
+
+	--accent: #c80512;
+	--accent-hover: #a1040e;
+	--accent-text: #b80410;
+	--accent-line: #c80512;
+	--accent-fg: #ffffff;
+
+	--border: #d2d2cc;
+	--border-strong: #1a1a1e;
+
+	--warning-bg: #0b0b0d;
+	--warning-fg: #f4f4f1;
+	--warning-dim: #c8c8ce;
+	--warning-border: #c80512;
+
+	--plate-bg: #111114;
+	--plate-overlay: linear-gradient(
+		180deg,
+		rgba(10, 10, 12, 0.32) 0%,
+		rgba(10, 10, 12, 0.86) 100%
+	);
+	--header-bg: rgba(244, 244, 241, 0.92);
+	--focus-ring: #c80512;
+}
+
+:root {
+	--container: 1240px;
+	--gutter: clamp(20px, 4vw, 48px);
+	--section-pad: clamp(64px, 8vw, 120px);
+	--header-h: 68px;
+	--callbar-h: 62px;
+
+	--radius: 0px;
+
+	--ease: cubic-bezier(0.2, 0, 0, 1);
+	--dur-fast: 150ms;
+	--dur-mid: 240ms;
+}

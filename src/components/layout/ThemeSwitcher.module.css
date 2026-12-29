@@ -1,0 +1,41 @@
+.button {
+	display: inline-flex;
+	align-items: center;
+	gap: 7px;
+	height: 36px;
+	padding: 0 11px;
+	border: 1px solid var(--border);
+	color: var(--fg);
+	font-family: var(--font-mono), monospace;
+	font-size: 12px;
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+	transition:
+		border-color var(--dur-fast) var(--ease),
+		color var(--dur-fast) var(--ease);
+}
+
+.button:hover {
+	border-color: var(--accent);
+	color: var(--accent-text);
+}
+
+.glyph {
+	flex-shrink: 0;
+}
+
+.panel {
+	width: 100%;
+	justify-content: center;
+	height: 44px;
+}
+
+@media (max-width: 1120px) {
+	.label {
+		display: none;
+	}
+
+	.panel .label {
+		display: inline;
+	}
+}
