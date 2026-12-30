@@ -142,7 +142,7 @@ User-facing copy is Russian (`ru`, default), Belarusian (`be`), and English (`en
 
 ## Credits
 
-Visual direction adapted from the [DriveElectro car repairing service website concept](https://www.behance.net/gallery/228702497/DriveElectro-website-car-repairing-service) by Uliana Kushta on Behance. Service structure and workshop bench imagery reference partner service [рейки.бел](https://xn--e1agce1a.xn--90ais/). Automotive detail photography sourced under the Unsplash License (Christian Wiediger, serjan midili, Frank Albrecht, Chris Liverani, Tim Meyer) — full links and attribution live in [docs/design/image-credits.md](docs/design/image-credits.md) and on `/credits`. Typefaces: Manrope, Inter, and JetBrains Mono (SIL OFL). Engineered by [Digital Belarus](https://digital-belarus.vercel.app/en) ([Daniel Kuzmin](https://kuzminklk.vercel.app/about)).
+Visual direction adapted from the [DriveElectro car repairing service website concept](https://www.behance.net/gallery/228702497/DriveElectro-website-car-repairing-service) by Uliana Kushta on Behance. Service structure and workshop bench imagery reference partner service [рейки.бел](https://xn--e1agce1a.xn--90ais/). Automotive detail photography sourced under the Unsplash License (Christian Wiediger, serjan midili, Frank Albrecht, Chris Liverani, Tim Meyer) — full links and attribution live in [docs/design/image-credits.md](docs/design/image-credits.md) and on `/credits`. Typefaces: Manrope, Inter, and JetBrains Mono (SIL OFL). Engineered by [Digital Belarus](https://digital-belarus.by/en) ([Daniel Kuzmin](https://kuzminklk.vercel.app/about)).
 
 ## License
 

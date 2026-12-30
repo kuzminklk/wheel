@@ -6,7 +6,7 @@ Every visual source and design reference used in **руль.бел** (`Wheel`) i
 
 - **Visual direction:** Inspired by [DriveElectro — website car repairing service](https://www.behance.net/gallery/228702497/DriveElectro-website-car-repairing-service) by Uliana Kushta on Behance.
 - **Partner service reference:** Service facts, diagnostic workflow, FAQ structure, and workshop steering rack imagery reference partner service [рейки.бел](https://xn--e1agce1a.xn--90ais/).
-- **Engineering & studio:** [Digital Belarus](https://digital-belarus.vercel.app/en) ([Daniel Kuzmin](https://kuzminklk.vercel.app/about)).
+- **Engineering & studio:** [Digital Belarus](https://digital-belarus.by/en) ([Daniel Kuzmin](https://kuzminklk.vercel.app/about)).
 
 ## Photography Inventory
 

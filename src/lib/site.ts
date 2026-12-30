@@ -20,7 +20,7 @@ export const site = {
 	},
 	studio: {
 		name: 'Digital Belarus',
-		url: 'https://digital-belarus.vercel.app',
+		url: 'https://digital-belarus.by',
 		authorName: 'Daniel Kuzmin',
 		authorUrl: 'https://kuzminklk.vercel.app/about',
 		repoUrl: 'https://github.com/kuzminklk/wheel',
